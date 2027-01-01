@@ -13,7 +13,7 @@
 
 | Partie | Photo | Commit de la photo (`git log --oneline`) |
 |---|---|---|
-| 3 (Q1–Q6) | ![partie 3](papier/partie3.jpg) | … |
+| 3 (Q1–Q6) | ![partie 3](C:\Users\lenovo\Downloads\1000097607.jpg) | … |
 
 Sans téléphone : écrivez ici « feuille signée ».
 
